@@ -1,0 +1,12 @@
+Name,URL,Status,Duration(ms),Result
+"Homepage",https://mycarjunction.com/,200,332,PASS
+"New Cars Listing",https://mycarjunction.com/new-cars,200,675,PASS
+"New Cars Under 5 Lakh",https://mycarjunction.com/new-cars/cars-under-5-lakh,200,150,PASS
+"New Sedan Cars",https://mycarjunction.com/new-cars/sedan-cars,200,189,PASS
+"Latest Cars Listing",https://mycarjunction.com/latest-cars,200,206,PASS
+"Car Loan EMI Calculator",https://mycarjunction.com/car-loan-emi-calculator,200,156,PASS
+"Popular Cars Listing",https://mycarjunction.com/popular-cars,200,325,PASS
+"Electric Cars Listing",https://mycarjunction.com/electric-cars,200,165,PASS
+"Upcoming Cars Listing",https://mycarjunction.com/upcoming-cars,200,140,PASS
+"Compare Cars Listing",https://mycarjunction.com/compare-cars,200,151,PASS
+"BMW M4 Competition vs Mercedes-Benz S-Class",https://seo-carj-frontend.tractorfirst.com/compare-cars/bmw-m4-competition-vs-mercedes-benz-s-class,403,5887,FAIL

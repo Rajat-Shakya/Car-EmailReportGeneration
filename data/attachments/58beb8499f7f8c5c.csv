@@ -1,0 +1,11 @@
+Name,URL,Status,Duration(ms),Result
+"Tata Brand Page",https://mycarjunction.com/tata,200,182,PASS
+"All Brands",https://mycarjunction.com/brands,200,106,PASS
+"News",https://mycarjunction.com/news,200,1051,PASS
+"Renault Duster PDP",https://mycarjunction.com/renault/duster,200,1491,PASS
+"Renault Duster Price in Mumbai",https://mycarjunction.com/renault/duster/price-in-mumbai,200,757,PASS
+"Renault Duster Specifications",https://mycarjunction.com/renault/duster/specifications,200,940,PASS
+"Renault Duster EMI Calculator",https://mycarjunction.com/renault/duster/car-loan-emi-calculator,200,875,PASS
+"Renault Duster Authentic 10 Turbo Variant",https://mycarjunction.com/renault/duster/authentic-10-turbo,200,634,PASS
+"Dealer Showrooms",https://mycarjunction.com/dealer-showrooms,200,171,PASS
+"Maruti Suzuki Dealer Showrooms",https://mycarjunction.com/maruti/dealer-showrooms,200,177,PASS
